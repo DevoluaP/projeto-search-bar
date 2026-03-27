@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animated Search</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Satoshi:wght@400;500;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="title">Search anything</div>
+    <p class="sub">Start typing to see suggestions</p>
+    <div class="search-wrap">
+      <div class="search-box">
+        <div class="search-icon">🔍</div>
+        <input
+          class="search-input"
+          id="searchInput"
+          type="text"
+          placeholder="Search projects, people, files..."
+        />
+        <div class="kbd"><span>⌘</span><span>K</span></div>
+      </div>
+      <div class="dropdown" id="dropdown"></div>
+    </div>
+    <div class="tags">
+      <div class="tag" onclick="fill('landing page')">Landing page</div>
+      <div class="tag" onclick="fill('dashboard')">Dashboard</div>
+      <div class="tag" onclick="fill('mobile app')">Mobile app</div>
+      <div class="tag" onclick="fill('design system')">Design system</div>
+      <div class="tag" onclick="fill('portfolio')">Portfolio</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
